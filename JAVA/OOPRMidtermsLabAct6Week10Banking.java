@@ -68,18 +68,18 @@ public class OOPRMidtermsLabAct6Week10Banking {
                         }
                         break;
 
-                    case 3: // Exit
+                    case 3: 
                         System.out.println("\nbye bye!");
                         break;
 
-                    default: // Invalid menu choice (e.g., entering 4 or 99)
+                    default: 
                         System.out.println("[ERROR] Invalid choice! Please select 1, 2, or 3.");
                         break;
                 }
 
             } catch (InputMismatchException e) {
                 System.out.println("[ERROR] Invalid input! Please enter a valid number.");
-                scanner.next(); // Clear the invalid input from scanner buffer
+                scanner.next(); 
             }
         }
 
